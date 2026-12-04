@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "snapshot_at": "2026-12-04T23:55:42.295Z",
+  "counts": {
+    "exclusion_records": 37509,
+    "excluded_unique_markets": 23972,
+    "excluded_sport_markets": 339,
+    "excluded_market_type_markets": 8044,
+    "unrecognized_markets": 734,
+    "unrecognized_source_outcomes": 1468,
+    "unrecognized_saved_markets": 56,
+    "unrecognized_saved_outcomes": 67
+  },
+  "counting_note": "Reasons may overlap. Unique market counts per reason must not be summed. Unrecognized markets are retained in raw catalog for audit but excluded from selection.",
+  "reasons": [
+    {
+      "reason": "book_unverified",
+      "description_ru": "Стакан не подтверждён",
+      "stage": "screening",
+      "records": 21238,
+      "market_records": 0,
+      "outcome_records": 21238,
+      "unique_markets": 10619,
+      "unique_outcomes": 21238,
+      "book_statuses": {
+        "stale_or_invalid_timestamp": 21238
+      }
+    },
+    {
+      "reason": "excluded_market_type",
+      "description_ru": "Тип рынка исключён настройками сканера",
+      "stage": "screening",
+      "records": 8044,
+      "market_records": 8044,
+      "outcome_records": 0,
+      "unique_markets": 8044,
+      "unique_outcomes": 0
+    },
+    {
+      "reason": "price_above_95",
+      "description_ru": "Цена выше 95%",
+      "stage": "screening",
+      "records": 2161,
+      "market_records": 0,
+      "outcome_records": 2161,
+      "unique_markets": 2161,
+      "unique_outcomes": 2161
+    },
+    {
+      "reason": "price_below_5",
+      "description_ru": "Цена ниже 5%",
+      "stage": "screening",
+      "records": 2161,
+      "market_records": 0,
+      "outcome_records": 2161,
+      "unique_markets": 2161,
+      "unique_outcomes": 2161
+    },
+    {
+      "reason": "no_ask",
+      "description_ru": "В стакане нет Ask",
+      "stage": "screening",
+      "records": 1424,
+      "market_records": 0,
+      "outcome_records": 1424,
+      "unique_markets": 1390,
+      "unique_outcomes": 1424,
+      "book_statuses": {
+        "no_ask": 1424
+      }
+    },
+    {
+      "reason": "outside_time_window",
+      "description_ru": "Вне временного окна",
+      "stage": "screening",
+      "records": 1391,
+      "market_records": 1391,
+      "outcome_records": 0,
+      "unique_markets": 1391,
+      "unique_outcomes": 0
+    },
+    {
+      "reason": "unclassified_market_type",
+      "description_ru": "Тип рынка не распознан",
+      "stage": "selection",
+      "records": 734,
+      "market_records": 734,
+      "outcome_records": 0,
+      "unique_markets": 734,
+      "unique_outcomes": 0
+    },
+    {
+      "reason": "excluded_sport",
+      "description_ru": "Вид спорта исключён настройками сканера",
+      "stage": "screening",
+      "records": 339,
+      "market_records": 339,
+      "outcome_records": 0,
+      "unique_markets": 339,
+      "unique_outcomes": 0
+    },
+    {
+      "reason": "invalid_market_data",
+      "description_ru": "Некорректные данные рынка",
+      "stage": "screening",
+      "records": 9,
+      "market_records": 9,
+      "outcome_records": 0,
+      "unique_markets": 9,
+      "unique_outcomes": 0
+    },
+    {
+      "reason": "market_inactive",
+      "description_ru": "Рынок неактивен",
+      "stage": "screening",
+      "records": 8,
+      "market_records": 8,
+      "outcome_records": 0,
+      "unique_markets": 8,
+      "unique_outcomes": 0
+    }
+  ],
+  "excluded_sports": [
+    {
+      "sport": "table-tennis",
+      "records": 339,
+      "unique_markets": 339
+    }
+  ],
+  "excluded_market_types": [
+    {
+      "market_type": "soccer_exact_score",
+      "records": 7824,
+      "unique_markets": 7824
+    },
+    {
+      "market_type": "assists",
+      "records": 128,
+      "unique_markets": 128
+    },
+    {
+      "market_type": "soccer_anytime_goalscorer",
+      "records": 92,
+      "unique_markets": 92
+    }
+  ],
+  "unrecognized_types": [
+    {
+      "market_type": "soccer_player_goals_plus_assists",
+      "markets": 276,
+      "source_outcomes": 552,
+      "saved_outcomes": 0,
+      "saved_markets": 0
+    },
+    {
+      "market_type": "soccer_player_goals",
+      "markets": 184,
+      "source_outcomes": 368,
+      "saved_outcomes": 0,
+      "saved_markets": 0
+    },
+    {
+      "market_type": "threes",
+      "markets": 142,
+      "source_outcomes": 284,
+      "saved_outcomes": 32,
+      "saved_markets": 32
+    },
+    {
+      "market_type": "steals",
+      "markets": 33,
+      "source_outcomes": 66,
+      "saved_outcomes": 9,
+      "saved_markets": 8
+    },
+    {
+      "market_type": "f1_practice_3_fastest",
+      "markets": 24,
+      "source_outcomes": 48,
+      "saved_outcomes": 2,
+      "saved_markets": 1
+    },
+    {
+      "market_type": "f1_qualifying_pole",
+      "markets": 24,
+      "source_outcomes": 48,
+      "saved_outcomes": 13,
+      "saved_markets": 8
+    },
+    {
+      "market_type": "blocks",
+      "markets": 16,
+      "source_outcomes": 32,
+      "saved_outcomes": 1,
+      "saved_markets": 1
+    },
+    {
+      "market_type": "exact_margin",
+      "markets": 11,
+      "source_outcomes": 22,
+      "saved_outcomes": 0,
+      "saved_markets": 0
+    },
+    {
+      "market_type": "f1_qualifying_constructor_pole",
+      "markets": 11,
+      "source_outcomes": 22,
+      "saved_outcomes": 6,
+      "saved_markets": 4
+    },
+    {
+      "market_type": "volleyball_set_winner",
+      "markets": 6,
+      "source_outcomes": 12,
+      "saved_outcomes": 0,
+      "saved_markets": 0
+    },
+    {
+      "market_type": "basketball_game_race_to_points",
+      "markets": 3,
+      "source_outcomes": 6,
+      "saved_outcomes": 0,
+      "saved_markets": 0
+    },
+    {
+      "market_type": "soccer_team_to_advance",
+      "markets": 2,
+      "source_outcomes": 4,
+      "saved_outcomes": 0,
+      "saved_markets": 0
+    },
+    {
+      "market_type": "basketball_game_overtime",
+      "markets": 1,
+      "source_outcomes": 2,
+      "saved_outcomes": 2,
+      "saved_markets": 1
+    },
+    {
+      "market_type": "soccer_game_corners_odd_even",
+      "markets": 1,
+      "source_outcomes": 2,
+      "saved_outcomes": 2,
+      "saved_markets": 1
+    }
+  ]
+}
