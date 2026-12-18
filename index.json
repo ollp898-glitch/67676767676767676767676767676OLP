@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "scanner_version": "BET-X clean rebuild",
+  "scan_started_at": "2026-12-18T21:09:23.095Z",
+  "scan_finished_at": "2026-12-18T21:12:20.796Z",
+  "snapshot_at": "2026-12-18T21:09:23.095Z",
+  "policy": {
+    "min_start_hours": 1,
+    "max_start_hours": 28,
+    "min_price_inclusive": 0.05,
+    "max_price_inclusive": 0.95,
+    "ask_required": true,
+    "min_liquidity_usd": null,
+    "max_spread": null,
+    "excluded_sports": [
+      "chess",
+      "table-tennis",
+      "darts"
+    ],
+    "excluded_market_types": [
+      "assists",
+      "soccer_exact_score",
+      "soccer_anytime_goalscorer",
+      "soccer_first_half_exact_score"
+    ]
+  },
+  "processed_markets": 26770,
+  "unique_markets": 26770,
+  "catalog_source": "gamma_events_keyset_time_filtered",
+  "catalog_time_window_hours": [
+    0,
+    29
+  ],
+  "unique_events": 1235,
+  "unique_matches": 830,
+  "source_outcomes": 37466,
+  "checked_outcomes": 35160,
+  "saved_outcomes": 18760,
+  "excluded_records": 28586,
+  "exclusion_unique_markets": 18151,
+  "excluded_sport_markets": 353,
+  "excluded_market_type_markets": 6852,
+  "unrecognized_markets": 1843,
+  "unrecognized_source_outcomes": 3686,
+  "unrecognized_saved_markets": 629,
+  "unrecognized_saved_outcomes": 1239,
+  "duplicate_markets": 0,
+  "duplicate_outcomes": 0,
+  "markets_with_ask": 9531,
+  "combo_markets": 15795,
+  "combo_events": 348,
+  "book_api_errors": 0,
+  "api_errors": 0,
+  "combo_verification": {
+    "status": "complete",
+    "pages": 601,
+    "coverage_complete": true,
+    "error": null
+  },
+  "pagination_complete": true,
+  "scan_status": "complete",
+  "freshness_status": "valid_at_publication",
+  "pages": 18,
+  "rankings_status": "complete",
+  "rankings_event_count": 830,
+  "rankings_tournament_count": 126
+}
