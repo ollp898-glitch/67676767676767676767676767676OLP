@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "snapshot_at": "2027-01-01T22:45:16.703Z",
+  "counts": {
+    "exclusion_records": 16072,
+    "excluded_unique_markets": 10865,
+    "excluded_sport_markets": 324,
+    "excluded_market_type_markets": 3735,
+    "unrecognized_markets": 1695,
+    "unrecognized_source_outcomes": 3390,
+    "unrecognized_saved_markets": 1268,
+    "unrecognized_saved_outcomes": 2372
+  },
+  "counting_note": "Reasons may overlap. Unique market counts per reason must not be summed. Unrecognized markets are retained in raw catalog for audit but excluded from selection.",
+  "reasons": [
+    {
+      "reason": "book_unverified",
+      "description_ru": "Стакан не подтверждён",
+      "stage": "screening",
+      "records": 5272,
+      "market_records": 0,
+      "outcome_records": 5272,
+      "unique_markets": 2636,
+      "unique_outcomes": 5272,
+      "book_statuses": {
+        "stale_or_invalid_timestamp": 5272
+      }
+    },
+    {
+      "reason": "excluded_market_type",
+      "description_ru": "Тип рынка исключён настройками сканера",
+      "stage": "screening",
+      "records": 3735,
+      "market_records": 3735,
+      "outcome_records": 0,
+      "unique_markets": 3735,
+      "unique_outcomes": 0
+    },
+    {
+      "reason": "price_above_95",
+      "description_ru": "Цена выше 95%",
+      "stage": "screening",
+      "records": 1977,
+      "market_records": 0,
+      "outcome_records": 1977,
+      "unique_markets": 1977,
+      "unique_outcomes": 1977
+    },
+    {
+      "reason": "price_below_5",
+      "description_ru": "Цена ниже 5%",
+      "stage": "screening",
+      "records": 1977,
+      "market_records": 0,
+      "outcome_records": 1977,
+      "unique_markets": 1977,
+      "unique_outcomes": 1977
+    },
+    {
+      "reason": "unclassified_market_type",
+      "description_ru": "Тип рынка не распознан",
+      "stage": "selection",
+      "records": 1695,
+      "market_records": 1695,
+      "outcome_records": 0,
+      "unique_markets": 1695,
+      "unique_outcomes": 0
+    },
+    {
+      "reason": "no_ask",
+      "description_ru": "В стакане нет Ask",
+      "stage": "screening",
+      "records": 687,
+      "market_records": 0,
+      "outcome_records": 687,
+      "unique_markets": 684,
+      "unique_outcomes": 687,
+      "book_statuses": {
+        "no_ask": 687
+      }
+    },
+    {
+      "reason": "excluded_sport",
+      "description_ru": "Вид спорта исключён настройками сканера",
+      "stage": "screening",
+      "records": 324,
+      "market_records": 324,
+      "outcome_records": 0,
+      "unique_markets": 324,
+      "unique_outcomes": 0
+    },
+    {
+      "reason": "outside_time_window",
+      "description_ru": "Вне временного окна",
+      "stage": "screening",
+      "records": 324,
+      "market_records": 324,
+      "outcome_records": 0,
+      "unique_markets": 324,
+      "unique_outcomes": 0
+    },
+    {
+      "reason": "invalid_market_data",
+      "description_ru": "Некорректные данные рынка",
+      "stage": "screening",
+      "records": 64,
+      "market_records": 64,
+      "outcome_records": 0,
+      "unique_markets": 64,
+      "unique_outcomes": 0
+    },
+    {
+      "reason": "market_inactive",
+      "description_ru": "Рынок неактивен",
+      "stage": "screening",
+      "records": 17,
+      "market_records": 17,
+      "outcome_records": 0,
+      "unique_markets": 17,
+      "unique_outcomes": 0
+    }
+  ],
+  "excluded_sports": [
+    {
+      "sport": "table-tennis",
+      "records": 323,
+      "unique_markets": 323
+    },
+    {
+      "sport": "darts",
+      "records": 1,
+      "unique_markets": 1
+    }
+  ],
+  "excluded_market_types": [
+    {
+      "market_type": "soccer_exact_score",
+      "records": 3404,
+      "unique_markets": 3404
+    },
+    {
+      "market_type": "assists",
+      "records": 258,
+      "unique_markets": 258
+    },
+    {
+      "market_type": "soccer_anytime_goalscorer",
+      "records": 73,
+      "unique_markets": 73
+    }
+  ],
+  "unrecognized_types": [
+    {
+      "market_type": "points",
+      "markets": 354,
+      "source_outcomes": 708,
+      "saved_outcomes": 607,
+      "saved_markets": 304
+    },
+    {
+      "market_type": "rebounds",
+      "markets": 334,
+      "source_outcomes": 668,
+      "saved_outcomes": 582,
+      "saved_markets": 296
+    },
+    {
+      "market_type": "threes",
+      "markets": 294,
+      "source_outcomes": 588,
+      "saved_outcomes": 497,
+      "saved_markets": 249
+    },
+    {
+      "market_type": "soccer_player_goals",
+      "markets": 146,
+      "source_outcomes": 292,
+      "saved_outcomes": 46,
+      "saved_markets": 46
+    },
+    {
+      "market_type": "steals",
+      "markets": 140,
+      "source_outcomes": 280,
+      "saved_outcomes": 261,
+      "saved_markets": 139
+    },
+    {
+      "market_type": "soccer_player_goals_plus_assists",
+      "markets": 123,
+      "source_outcomes": 246,
+      "saved_outcomes": 50,
+      "saved_markets": 50
+    },
+    {
+      "market_type": "exact_margin",
+      "markets": 87,
+      "source_outcomes": 174,
+      "saved_outcomes": 71,
+      "saved_markets": 42
+    },
+    {
+      "market_type": "blocks",
+      "markets": 85,
+      "source_outcomes": 170,
+      "saved_outcomes": 142,
+      "saved_markets": 83
+    },
+    {
+      "market_type": "anytime_touchdowns",
+      "markets": 46,
+      "source_outcomes": 92,
+      "saved_outcomes": 54,
+      "saved_markets": 27
+    },
+    {
+      "market_type": "two_plus_touchdowns",
+      "markets": 33,
+      "source_outcomes": 66,
+      "saved_outcomes": 4,
+      "saved_markets": 3
+    },
+    {
+      "market_type": "first_touchdowns",
+      "markets": 29,
+      "source_outcomes": 58,
+      "saved_outcomes": 48,
+      "saved_markets": 24
+    },
+    {
+      "market_type": "basketball_game_race_to_points",
+      "markets": 15,
+      "source_outcomes": 30,
+      "saved_outcomes": 8,
+      "saved_markets": 4
+    },
+    {
+      "market_type": "basketball_game_overtime",
+      "markets": 5,
+      "source_outcomes": 10,
+      "saved_outcomes": 0,
+      "saved_markets": 0
+    },
+    {
+      "market_type": "team_touchdowns",
+      "markets": 3,
+      "source_outcomes": 6,
+      "saved_outcomes": 2,
+      "saved_markets": 1
+    },
+    {
+      "market_type": "total_dst_touchdowns",
+      "markets": 1,
+      "source_outcomes": 2,
+      "saved_outcomes": 0,
+      "saved_markets": 0
+    }
+  ]
+}
